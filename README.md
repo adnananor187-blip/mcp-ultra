@@ -1,0 +1,1 @@
+# MCP Ultra AI Automation Platform - منصة أتمتة الذكاء الاصطناعي ## Features - 7 AI Agents powered by Ollama (llama3, gemma3) - PyWebview Desktop Application - Real-time Pipeline Execution ## Installation ```bash pip install pywebview ollama pull llama3:latest ollama pull gemma3:latest ``` ## Usage ```bash python main.py ``` ## License MIT
